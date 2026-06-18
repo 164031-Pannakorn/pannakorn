@@ -1,10 +1,10 @@
-pr("โปรแกรมคำนวณพื้นที่และเส้นรอบรูปสี่เหลี่ยมมุมฉาก")
+print("Rectangle Area and Perimeter Calculator")
 
-กว้าง = float(input("กรุณากรอกความกว้าง: "))
-ยาว = float(input("กรุณากรอกความยาว: "))
+width = float(input("Enter width: "))
+length = float(input("Enter length: "))
 
-พื้นที่ = กว้าง * ยาว
-เส้นรอบรูป = 2 * (กว้าง + ยาว)
+area = width * length
+perimeter = 2 * (width + length)
 
-print("พื้นที่ =", พื้นที่)
-print("เส้นรอบรูป =", เส้นรอบรูป)
+print("Area =", area)
+print("Perimeter =", perimeter)
